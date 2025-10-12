@@ -27,7 +27,7 @@ export default function LoginPage() {
                 setError('Invalid email or password');
             } else {
                 // Redirect to the dashboard on successful login
-                router.push('/dashboard');
+                router.push('/');
             }
         } catch {
             setError('An unexpected error occurred.');
